@@ -1,0 +1,4 @@
+house-prediction
+en la carpeta raiz:  venv\Scripts\Activate.ps1
+en la carpeta streamlit-app: streamlit run app.py
+apagar: deactivate
